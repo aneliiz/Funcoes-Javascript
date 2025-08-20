@@ -2,5 +2,5 @@ function saudacao() {
   console.log("Olá, mundo!");
 }
 
-// Chamando a função
+// Chamando a funçãodsds
 saudacao();
